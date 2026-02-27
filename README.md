@@ -1,6 +1,9 @@
-# Chemistry — Chapter 17: Ions & Ionic Bonding
+# Chemistry — 10th Grade Study Materials
 
-Study materials for 10th Grade Chemistry, Chapter 17.
+![Validate](https://github.com/kellylynnboyle/Chemistry/actions/workflows/validate.yml/badge.svg)
+![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)
+
+Study materials for 10th Grade Chemistry, organized by chapter.
 
 ## Repository Structure
 
@@ -36,3 +39,4 @@ Chemistry/
 
 ---
 *Repository maintained for academic study purposes.*
+

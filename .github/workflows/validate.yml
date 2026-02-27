@@ -1,0 +1,44 @@
+name: Validate Repo Structure
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    name: Check structure and required files
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Check required root files exist
+        run: |
+          echo "Checking required files..."
+          files=("README.md" "LICENSE" "CHANGELOG.md" ".gitignore")
+          for f in "${files[@]}"; do
+            if [ ! -f "$f" ]; then
+              echo "❌ Missing: $f"
+              exit 1
+            else
+              echo "✅ Found: $f"
+            fi
+          done
+
+      - name: Check materials folder exists
+        run: |
+          if [ ! -d "materials" ]; then
+            echo "❌ Missing materials/ directory"
+            exit 1
+          else
+            echo "✅ materials/ directory exists"
+            find materials -name "*.pdf" | sort
+          fi
+
+      - name: Count and report PDFs
+        run: |
+          count=$(find materials -name "*.pdf" | wc -l)
+          echo "📚 Total PDFs in repo: $count"
