@@ -2,16 +2,22 @@
 
 Study materials for 10th Grade Chemistry, Chapter 17.
 
-## Files
+## Repository Structure
 
-| File | Description |
-|------|-------------|
-| `17__Ions.pdf` | Chapter overview — Ions |
-| `17_1_Ions__Ionic_Bonding_Notes.pdf` | Section 17.1 Notes — Ions & Ionic Bonding |
-| `17_2_Ions__Ionic_Bonding_PPT.pdf` | Section 17.2 Slideshow — Ions & Ionic Bonding |
-| `17_3_IonicBondingPracticeProblems1.pdf` | Section 17.3 Practice Problems Set 1 |
-| `17_4_Ionic_Compounds_Matchmaker.pdf` | Section 17.4 Matchmaker Worksheet |
-| `17_4_Naming_Ionic_CompoundsS.pdf` | Section 17.4 Naming Ionic Compounds |
+```
+Chemistry/
+├── materials/
+│   └── chapter-17/
+│       ├── 17__Ions.pdf                        # Chapter overview
+│       ├── 17_1_Ions__Ionic_Bonding_Notes.pdf  # Section 17.1 Notes
+│       ├── 17_2_Ions__Ionic_Bonding_PPT.pdf    # Section 17.2 Slides
+│       ├── 17_3_IonicBondingPracticeProblems1.pdf  # Practice Problems
+│       ├── 17_4_Ionic_Compounds_Matchmaker.pdf # Matchmaker Worksheet
+│       └── 17_4_Naming_Ionic_CompoundsS.pdf    # Naming Worksheet
+├── CHANGELOG.md
+├── LICENSE
+└── README.md
+```
 
 ## Key Concepts
 
